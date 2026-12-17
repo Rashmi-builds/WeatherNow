@@ -1,0 +1,5 @@
+.hero.condition-rain:before,.hero.condition-storm:before{background:radial-gradient(ellipse at 78% 45%,#4e9fce20,transparent 50%)}
+.hero.condition-snow:before,.hero.condition-fog:before{background:radial-gradient(ellipse at 78% 45%,#a6cae51a,transparent 50%)}
+.hero.condition-cloud:before{background:radial-gradient(ellipse at 78% 45%,#718fb41a,transparent 50%)}
+.art-bolt{position:absolute;z-index:1;top:104px;left:81px;color:#ffe68d;font-size:35px;font-weight:700;line-height:1;text-shadow:0 0 12px #ffc64d;animation:bolt-flash 2.8s infinite}
+@keyframes bolt-flash{0%,54%,58%,100%{opacity:0}55%,57%{opacity:1}}
